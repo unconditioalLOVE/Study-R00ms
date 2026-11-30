@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f5f5f7">
-<title>Study Rooms</title>
+<title>Study R00ms</title>
 <link rel="icon" href="./IMG_4943.jpeg" type="image/jpeg">
 <link rel="apple-touch-icon" href="./IMG_4943.jpeg">
 <style>
@@ -72,13 +72,6 @@ main{position:relative}
 body.locked main{display:none}
 h1 .clock{font-size:11px;font-weight:500;letter-spacing:0;color:var(--muted);margin-left:9px;font-variant-numeric:tabular-nums;vertical-align:middle}
 .secta{position:absolute;top:calc(8px + env(safe-area-inset-top));right:18px;font-size:9px;letter-spacing:.03em;color:#a3a5aa;text-transform:none;line-height:1}
-.secta #upd-btn{padding:6px 0;font-size:9px;letter-spacing:.03em;color:#a3a5aa;line-height:1}
-#upd-pop{position:absolute;top:38px;right:0;z-index:20;width:min(300px,calc(100vw - 36px));max-height:60vh;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:0 6px 20px rgba(0,0,0,.08);text-align:left;color:var(--ink);line-height:1.6}
-#upd-pop .ud{font-size:10px;font-weight:700;color:var(--muted);margin:10px 0 4px;letter-spacing:.02em}
-#upd-pop .ud:first-child{margin-top:0}
-#upd-pop .ui{font-size:11px;display:flex;gap:6px}
-#upd-pop .ut{flex:none;font-size:9px;font-weight:700;padding:1px 6px;border-radius:6px;height:15px;margin-top:2px;background:#e8f4ee;color:#1f7a50}
-#upd-pop .ut.fix{background:#e9eefb;color:#3b5fb0}
 .tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:6px}
 .admin-tag{font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
 .credit{margin-top:26px;text-align:center;font-size:9px;letter-spacing:.14em;color:#b2b4b9;text-transform:none}
@@ -105,14 +98,6 @@ h1 .clock{font-size:11px;font-weight:500;letter-spacing:0;color:var(--muted);mar
 .ml-sub{font-size:11px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 input,textarea{-webkit-user-select:text;user-select:text}
-.cdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-left:8px;vertical-align:middle;flex:none}
-.sm-at{font-size:10px;font-weight:500;letter-spacing:0;text-transform:none;color:#9b9da2;margin-left:5px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.crowd{display:flex;flex-wrap:wrap;align-items:center;gap:2px;margin-top:6px}
-.cbtn{width:30px;height:30px;padding:0;border-radius:50%;background:transparent;position:relative}
-.cbtn::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--c);opacity:.35}
-.cbtn.pd::after{opacity:.6;inset:7px;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--c)}
-.cbtn.on::after{opacity:1;inset:7px;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--c)}
-.ccap{font-size:10px;color:var(--muted);flex-basis:100%;margin:0 0 0 4px;line-height:1.4}
 #no-data{display:none;min-height:46vh;align-items:center;justify-content:center;text-align:center;padding:40px 20px;color:var(--muted);font-size:14px;line-height:2.1}
 main.nodata #no-data{display:flex}
 main.nodata .summary,main.nodata #next-panel,main.nodata .toolbar,main.nodata #count,main.nodata #room-list,main.nodata .notice{display:none!important}
@@ -173,35 +158,17 @@ main.nodata .summary,main.nodata #next-panel,main.nodata .toolbar,main.nodata #c
 .sf-cap{font-size:10px;line-height:1.65;color:#777}
 .sf-hint{font-size:9px;color:#9a9ca1;text-align:center;margin-top:-2px}
 .guide-callout{font-size:10px!important;color:#6c6f75!important;background:#f3f3f5;border-radius:9px;padding:9px 10px;margin-top:10px!important}
-.guide-colors{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:10px 0}
-.guide-color{border-radius:9px;padding:8px 4px;text-align:center;background:#f6f6f7;font-size:9px;color:#555}
-.guide-color i{display:block;width:12px;height:12px;border-radius:50%;margin:0 auto 5px}
 .guide-link{color:#3868bd;text-decoration:underline;text-underline-offset:2px}
 @media(min-width:520px){#guide-modal{align-items:center}.guide-sheet{border-radius:22px}.guide-flow{grid-template-columns:repeat(3,1fr)}}
 
-/* ---- 通知 ---- */
 #hero{position:relative}
-#notif-btn{position:absolute;top:0;right:0;display:flex;align-items:center;gap:5px;padding:8px 12px 8px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);color:#666;font-size:11px;font-weight:700;line-height:1;white-space:nowrap}
-#notif-btn svg{width:14px;height:14px;flex:none}
-#notif-btn:active{opacity:.8}
-#notif-btn.on{background:var(--green-bg);border-color:#bfe3d0;color:var(--green)}
-#nf-modal{position:fixed;inset:0;z-index:120;background:rgba(20,22,26,.42);display:flex;align-items:center;justify-content:center;padding:24px}
-.nf-card{width:min(100%,320px);background:#fff;border-radius:20px;padding:22px 20px 16px;text-align:center;box-shadow:0 12px 50px rgba(0,0,0,.2)}
-.nf-title{font-size:16px;font-weight:700;letter-spacing:-.02em;margin:0 0 8px;color:var(--ink)}
-.nf-text{font-size:12px;color:#777;line-height:1.8;margin:0 0 16px}
-.nf-row{display:flex;gap:8px}
-.nf-row button{flex:1;padding:12px;border-radius:12px;font-size:14px;font-weight:650}
-#nf-no{background:#f0f0f2;color:#555}
-#nf-yes{background:#202124;color:#fff}
-#nf-toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:130;background:#202124;color:#fff;font-size:12px;line-height:1.6;padding:11px 16px;border-radius:16px;max-width:90vw;text-align:center;white-space:pre-line;box-shadow:0 6px 20px rgba(0,0,0,.2)}
 </style>
 </head>
 <body class="locked">
 <main>
-<div class="secta"><button type="button" id="help-open" aria-haspopup="dialog">使い方</button><button type="button" id="upd-btn" aria-expanded="false">更新履歴</button><div id="upd-pop" hidden></div></div>
-<header><div class="brand">STUDY ROOMS</div><div class="hdr-r"><div class="school" id="school">校舎未設定</div><button type="button" id="menu-btn" hidden aria-label="ADMINメニュー"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg></button></div></header>
+<div class="secta"><button type="button" id="help-open" aria-haspopup="dialog">使い方</button></div>
+<header><div class="brand">STUDY R00MS</div><div class="hdr-r"><div class="school" id="school">校舎未設定</div><button type="button" id="menu-btn" hidden aria-label="ADMINメニュー"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg></button></div></header>
 <section id="hero">
-<button type="button" id="notif-btn" aria-pressed="false" aria-label="通知の設定"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span id="nf-label">通知をオン</span></button>
 <h1>自習室<span class="clock" id="clock"></span></h1>
 <p class="sub">今日、利用できる教室を確認</p>
 <div id="top-row"><button type="button" id="top-btn" hidden><span id="tb-label">受講証</span></button></div>
@@ -217,15 +184,13 @@ main.nodata .summary,main.nodata #next-panel,main.nodata .toolbar,main.nodata #c
 <p class="count" id="count"></p>
 <section class="room-list" id="room-list"><div class="empty">まだデータがありません。<br>河合塾の自習室ページでショートカットを実行してください。</div></section>
 <div class="notice">自習室は変更になる場合があります。利用前に校舎の掲示板で最新情報を確認してください。満席の場合は入室できないことがあります。</div>
-<div class="footer"><span id="updated">最終更新：未取得</span><button id="toggle-import">JSONを手動で読み込む</button></div>
+<div class="footer"><span id="updated">最終更新：未取得</span><button id="toggle-import" hidden>JSONを手動で読み込む</button></div>
 <section id="import"><textarea id="json-input" placeholder="ショートカットで取得したJSONを貼り付け"></textarea><button id="load-json">読み込む</button></section>
 <div class="tools"><button type="button" id="logout">ログアウト</button></div>
-<div class="credit">DEVELOPED BY unconditionalLOVE</div>
+<div id="offline-note" hidden style="font-size:11px;color:#85878c;margin-top:12px">オフライン・前回取得した情報を表示しています</div><div class="credit">DEVELOPED BY unconditionalLOVE</div>
 </main>
 <div id="adm-backdrop" hidden></div>
 <aside id="admin-drawer" hidden aria-label="ADMINメニュー"><div class="adm-head"><strong>ADMIN</strong><button type="button" class="adm-close" id="adm-close" aria-label="閉じる">×</button></div><div id="admin-slot"></div></aside>
-<div id="nf-modal" hidden role="dialog" aria-modal="true" aria-labelledby="nf-title"><div class="nf-card"><div class="nf-title" id="nf-title"></div><p class="nf-text" id="nf-text"></p><div class="nf-row"><button type="button" id="nf-no">いいえ</button><button type="button" id="nf-yes">はい</button></div></div></div>
-<div id="nf-toast" hidden role="status"></div>
 <div id="tk-view" hidden role="dialog" aria-modal="true" aria-label="受講証">
  <img id="tk-img" alt="" hidden draggable="false">
  <div id="tk-empty" hidden>
@@ -245,22 +210,22 @@ main.nodata .summary,main.nodata #next-panel,main.nodata .toolbar,main.nodata #c
 </div>
 <div id="guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="guide-title">
  <div class="guide-sheet">
-  <div class="guide-head"><strong id="guide-title">Study Rooms の使い方</strong><button type="button" class="guide-close" id="guide-close" aria-label="閉じる">×</button></div>
+  <div class="guide-head"><strong id="guide-title">Study R00ms の使い方</strong><button type="button" class="guide-close" id="guide-close" aria-label="閉じる">×</button></div>
   <p class="guide-intro">最初にホーム画面へ追加すると、次回からアイコンをタップしてすぐに開けます。基本操作もここで確認できます。</p>
 
   <section class="guide-section guide-priority">
    <h3>Safariからホーム画面に追加する</h3>
-   <p>ホーム画面に追加すると、Study Roomsをアイコンからすぐに開けます。iOS 26では「ウェブアプリとして開く」が初期状態でオンになっています。</p>
+   <p>ホーム画面に追加すると、Study R00msをアイコンからすぐに開けます。iOS 26では「ウェブアプリとして開く」が初期状態でオンになっています。</p>
 
    <div class="sf-steps" id="sf-steps" aria-label="iPhoneのSafariでホーム画面に追加する手順の画面イメージ"></div>
    <div class="sf-hint">← 左右にスワイプして手順を見る →</div>
 
    <ol>
-    <li>iPhoneのSafariでStudy Roomsを開きます。</li>
+    <li>iPhoneのSafariでStudy R00msを開きます。</li>
     <li>画面右下のページメニュー「•••」をタップして「共有」を選びます。タブレイアウトが「上」「下」の場合は、共有ボタンを直接タップします。</li>
     <li>共有シートの「その他」をタップし、「ホーム画面に追加」を選びます。見つからないときは下へスクロールします。</li>
     <li>「ウェブアプリとして開く」がオンになっていることを確認します。通常は最初からオンです。</li>
-    <li>右上の「追加」をタップすると、ホーム画面にStudy Roomsのアイコンが追加されます。</li>
+    <li>右上の「追加」をタップすると、ホーム画面にStudy R00msのアイコンが追加されます。</li>
    </ol>
    <div class="guide-callout"><b>「ホーム画面に追加」が見つからない場合</b><br>共有メニューの一番下までスクロールし、「アクションを編集」から「ホーム画面に追加」を追加してください。</div>
    <p><a class="guide-link" href="https://support.apple.com/ja-jp/guide/iphone/iphea86e5236/27/ios/27" target="_blank" rel="noopener">Apple公式：Safariでウェブサイトをアプリにする</a></p>
@@ -274,43 +239,26 @@ main.nodata .summary,main.nodata #next-panel,main.nodata .toolbar,main.nodata #c
    <p>「教室一覧」右側の日付メニューを切り替えると、その日の予定を確認できます。今日の予定では、利用可能・開始前の表示も確認できます。</p>
   </section>
 
-  <section class="guide-section">
-   <div class="guide-tag">03 / CROWD STATUS</div><h3>混雑状況を評価・確認する</h3>
-   <p>現在利用時間内の教室カードをタップすると、評価用の丸が表示されます。状態に近い色を選んでください。</p>
-   <div class="guide-colors"><div class="guide-color"><i style="background:#9a9ca1"></i>灰色<br>未評価</div><div class="guide-color"><i style="background:#2fb36b"></i>緑色<br>比較的空いている</div><div class="guide-color"><i style="background:#f09a2a"></i>オレンジ<br>混んでいる</div><div class="guide-color"><i style="background:#e5484d"></i>赤色<br>利用不可</div></div>
-   <p>評価はほかのログインユーザーにも共有されます。表示時刻は、その評価が保存された時点です。評価できるのは教室の利用時間内です。</p>
-  </section>
-
-  <section class="guide-section">
-   <div class="guide-tag">04 / DATA UPDATE</div><h3>自習室情報を更新する</h3>
+<section class="guide-section">
+   <div class="guide-tag">03 / DATA UPDATE</div><h3>自習室情報を更新する</h3>
    <p>河合塾のマイページで自習室情報を表示し、設定済みのショートカットを実行してデータを取り込みます。更新後、表示内容と最終更新時刻を確認してください。</p>
-   <p>ショートカットが使えない場合は、ページ下部の「JSONを手動で読み込む」から、取得済みのJSONを貼り付けて読み込むこともできます。</p>
    <p class="guide-callout">表示内容は変更される場合があります。実際に利用する前に、校舎の掲示板などで最新情報を確認してください。</p>
   </section>
 
-  <section class="guide-section">
-   <div class="guide-tag">05 / NOTIFICATION</div><h3>終了前の通知（任意）</h3>
-   <p>右上の「通知をオン」を押して許可すると、本日最後の自習室が終わる3分前にお知らせします。もう一度押すとオフにできます。</p>
-   <p class="guide-callout">通知はStudy Roomsを開いている間（またはバックグラウンドで動いている間）に届きます。iPhoneではホーム画面に追加したアプリから設定してください。アプリを完全に閉じていると届かない場合があります。</p>
-  </section>
-  <section class="guide-section">
-   <div class="guide-tag">06 / TICKET</div><h3>受講証</h3>
+<section class="guide-section">
+   <div class="guide-tag">04 / TICKET</div><h3>受講証</h3>
    <p>右上の「受講証」ボタンを押すと、登録したスクショが全画面で表示されます。最初は未登録なので、案内画面からスクショを1枚選んで登録します（登録は任意です）。</p>
    <p>スクショを選ぶと、実際の表示と同じ全画面で位置を調整できます。指でスワイプして動かし、ピンチで拡大・縮小します。下の「完了」で登録され、「キャンセル」でやめられます。</p>
    <p>閉じるボタンはありません。画面を1秒長押しすると閉じます。</p>
    <p>スクショを差し替える・削除するときは、受講証を表示した状態で画面を5回続けてタップします。メニューが出るので「差し替える」か「削除する」を選んでください。差し替えのときも位置を調整できます。</p>
    <p class="guide-callout">スクショはこの端末の中にだけ、アカウントごとに保存されます。サーバーには送られず、開発者を含め第三者には共有されません。別の端末では登録し直しが必要です。</p>
   </section>
-  <section class="guide-section">
-   <div class="guide-tag">ADMIN</div><h3>管理者専用機能</h3>
-   <p>管理者には、画面右上の「≡」からADMINメニューが開きます。JSON編集、バックアップ、共有解除、テスターモード（仮JSONの試し表示を含む）が使えます。一般ユーザーには表示されません。テスターモードのデータは自分の画面内だけで使われ、実データには保存されません。</p>
-  </section>
-  <p class="guide-intro">画面イラストは、iOS 26以降のSafari（コンパクト表示）の画面をもとにした図です。端末やタブレイアウトの設定によって、ボタンの位置や名前が少し異なる場合があります。</p>
+<p class="guide-intro">画面イラストは、iOS 26以降のSafari（コンパクト表示）の画面をもとにした図です。端末やタブレイアウトの設定によって、ボタンの位置や名前が少し異なる場合があります。</p>
  </div>
 </div>
 
 <div id="login" hidden><div class="login-card">
-<div class="brand">STUDY ROOMS</div>
+<div class="brand">STUDY R00MS</div>
 <p style="margin:8px 0 18px"><button type="button" id="help-open-login" style="padding:0;font-size:12px">？ 使い方・ホーム画面への追加方法</button></p>
 <h2 id="login-title">学籍番号を入力してください</h2>
 <p>6桁の学籍番号とパスワードでログインします。別の端末でも同じ組み合わせで同じアカウントに入れます。</p>
@@ -336,7 +284,7 @@ function buildSafariSteps(){
   <path d="M171 21.5a8 8 0 0 1 11 0M173.2 24a5 5 0 0 1 6.6 0" stroke="${c}" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="176.5" cy="26.6" r="1.3" fill="${c}"/>
   <rect x="186" y="17" width="21" height="11" rx="3.4" fill="none" stroke="${c}" opacity=".45"/>${R(188,19,15,7,2,c)}`;
  const page=`${R(5,5,210,430,34,"#f5f5f7")}
-  ${T(18,56,"STUDY ROOMS",{s:6.5,w:700,c:"#777",ls:1})}${T(202,56,"立川校",{s:7,c:"#85878c",a:"end"})}
+  ${T(18,56,"STUDY R00MS",{s:6.5,w:700,c:"#777",ls:1})}${T(202,56,"立川校",{s:7,c:"#85878c",a:"end"})}
   ${T(18,84,"自習室",{s:22,w:700})}${T(18,100,"今日、利用できる教室を確認",{s:7.5,c:"#85878c"})}
   ${R(14,110,192,98,14,"#202124")}${T(26,129,"AVAILABLE NOW",{s:6.5,c:"#bfc1c5"})}
   ${T(26,150,"2階専用自習室",{s:13,w:700,c:"#fff"})}${T(26,168,"4A",{s:13,w:700,c:"#fff"})}${T(26,186,"5C",{s:13,w:700,c:"#fff"})}
@@ -356,7 +304,7 @@ function buildSafariSteps(){
  const sep=(y)=>`<path d="M26 ${y}H206" stroke="#e5e5ea" stroke-width=".8"/>`;
  const sheetHead=(top)=>`
   ${R(24,top+16,30,30,8,"#202124")}${T(39,top+35,"SR",{s:9,w:800,c:"#fff",a:"middle"})}
-  ${T(62,top+28,"Study Rooms",{s:9.5,w:700})}${T(62,top+39,"unconditioallove.github.io",{s:6.5,c:"#85878c"})}${T(62,top+49,"オプション ›",{s:6.5,c:blue})}
+  ${T(62,top+28,"Study R00ms",{s:9.5,w:700})}${T(62,top+39,"unconditioallove.github.io",{s:6.5,c:"#85878c"})}${T(62,top+49,"オプション ›",{s:6.5,c:blue})}
   <circle cx="196" cy="${top+30}" r="10" fill="#e5e5ea"/><path d="M192.5 ${top+26.5}l7 7M199.5 ${top+26.5}l-7 7" stroke="#6c6c70" stroke-width="1.6" stroke-linecap="round"/>`;
  const sheet=(top)=>`<path d="M5 ${top+30}Q5 ${top} 35 ${top}H185Q215 ${top} 215 ${top+30}V435H5Z" fill="#f2f2f7"/>`;
  const dim=(a)=>`<rect x="5" y="5" width="210" height="430" fill="#000" opacity="${a}"/>`;
@@ -390,7 +338,7 @@ function buildSafariSteps(){
   ${T(22,92,"キャンセル",{s:9.5,c:blue})}${T(118,92,"ホーム画面に追加",{s:9,w:700,a:"middle"})}
   ${R(168,76,38,22,11,"#fff")}${T(187,91,"追加",{s:9.5,w:700,c:blue,a:"middle"})}<rect x="167" y="75" width="40" height="24" rx="12" fill="none" stroke="${blue}" stroke-width="1.8"/>
   ${R(14,112,192,86,14,"#fff")}${R(26,126,50,50,12,"#202124")}${T(51,157,"SR",{s:14,w:800,c:"#fff",a:"middle"})}
-  ${T(86,142,"Study Rooms",{s:10,w:700})}<path d="M86 150H196" stroke="#e5e5ea"/>${T(86,164,"unconditioallove.github.io",{s:7,c:"#85878c"})}
+  ${T(86,142,"Study R00ms",{s:10,w:700})}<path d="M86 150H196" stroke="#e5e5ea"/>${T(86,164,"unconditioallove.github.io",{s:7,c:"#85878c"})}
   ${T(26,190,"ホーム画面から開いたとき、アプリのように表示します",{s:5.8,c:"#85878c"})}
   ${R(14,212,192,44,13,"#fff")}${T(26,238,"ウェブアプリとして開く",{s:9.5})}${R(160,225,38,22,11,"#34c759")}<circle cx="187" cy="236" r="9" fill="#fff"/>
   <rect x="13" y="211" width="194" height="46" rx="14" fill="none" stroke="${blue}" stroke-width="1.8"/>`);
@@ -399,14 +347,14 @@ function buildSafariSteps(){
  let grid="";
  for(let r=0;r<4;r++)for(let c=0;c<4;c++){
   const k=r*4+c,x=22+c*48,y=62+r*72;
-  if(r===1&&c===2){grid+=`<circle cx="${x+19}" cy="${y+19}" r="30" fill="#fff" opacity=".22"/>${R(x,y,38,38,9,"#202124")}${T(x+19,y+24,"SR",{s:12,w:800,c:"#fff",a:"middle"})}${T(x+19,y+52,"Study Rooms",{s:6.8,c:"#fff",w:600,a:"middle"})}`;continue}
+  if(r===1&&c===2){grid+=`<circle cx="${x+19}" cy="${y+19}" r="30" fill="#fff" opacity=".22"/>${R(x,y,38,38,9,"#202124")}${T(x+19,y+24,"SR",{s:12,w:800,c:"#fff",a:"middle"})}${T(x+19,y+52,"Study R00ms",{s:6.8,c:"#fff",w:600,a:"middle"})}`;continue}
   grid+=`${R(x,y,38,38,9,cols[k%cols.length],'opacity=".88"')}${R(x+7,y+46,24,4,2,"#fff",'opacity=".75"')}`;
  }
  const s6=svg(6,"#fff",`<defs><linearGradient id="sfw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7aa7e8"/><stop offset=".55" stop-color="#b79be6"/><stop offset="1" stop-color="#f0a8c8"/></linearGradient></defs>
   ${R(5,5,210,430,34,"url(#sfw)")}${grid}
   ${R(14,366,192,54,22,"#fff",'opacity=".28"')}${[0,1,2,3].map(c=>R(26+c*47,374,38,38,9,cols[(c*3+2)%cols.length],'opacity=".9"')).join("")}`);
  const caps=[
-  ["① ページメニュー「•••」","Safariで Study Rooms を開き、画面右下の「•••」をタップします。"],
+  ["① ページメニュー「•••」","Safariで Study R00ms を開き、画面右下の「•••」をタップします。"],
   ["② 共有","メニューの「共有」をタップします。タブレイアウトが「上」「下」なら、共有ボタンを直接タップします。"],
   ["③ その他","共有シートの「その他」をタップします。"],
   ["④ ホーム画面に追加","一覧から「ホーム画面に追加」をタップします。見つからないときは下へスクロールします。"],
@@ -430,7 +378,7 @@ function buildSafariSteps(){
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!modal.hidden)close()});
 })();
 let dataset = null;
-const SR=window.SR={shared:null,test:null,legacy:()=>dataset};
+const SR=window.SR={shared:null,test:null,legacy:()=>dataset,canImport:false,ready:false};
 function activeData(){return SR.test?SR.test.data:(SR.shared||dataset)}
 const pad = n => String(n).padStart(2,"0");
 function parseDate(s){
@@ -455,18 +403,22 @@ function todayKey(){
  const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 }
 const fmtHM=m=>`${pad(Math.floor(m/60))}:${pad(m%60)}`;
-// 混雑状況：0未評価(灰) 1比較的空いています(緑) 2混んでいます(オレンジ) 3利用不可(赤)
-const CROWD_LV=[{c:"#9a9ca1",n:"未評価"},{c:"#2fb36b",n:"比較的空いています"},{c:"#f09a2a",n:"混んでいます"},{c:"#e5484d",n:"利用不可"}];
-let crowdOpenId=null;
-SR.closeCrowd=()=>{crowdOpenId=null};
-const crowdAvail=()=>!SR.test&&typeof SR.crowd==="function"&&typeof SR.setCrowd==="function";
-const hhmm=ms=>{const d=new Date(ms);return `${pad(d.getHours())}:${pad(d.getMinutes())}`};
-function renderSummary(active,now,hasUpcoming){
+function renderSummary(active,now,upcoming,hasToday){
  const main=$("summary-main"),det=$("summary-detail");
  main.innerHTML="";
  if(!active.length){
-  main.textContent="NO ROOM AVAILABLE";
-  det.textContent=hasUpcoming?"現在利用できる自習室はありません":"本日の利用時間は終了しました";
+  if(upcoming.length){
+   const rem=upcoming[0]._time.start-now;
+   $("today-label").textContent="NOT AVAILABLE NOW";
+   main.textContent=`あと${rem>=60?Math.floor(rem/60)+"時間":""}${rem%60?rem%60+"分":""}で利用できます`;
+   det.textContent="現在利用できる自習室はありません";
+  }else if(hasToday){
+   main.textContent="今日もお疲れ様でした。";
+   det.textContent="本日の利用時間は終了しました";
+  }else{
+   main.textContent="NO ROOM AVAILABLE";
+   det.textContent="本日の利用予定はありません";
+  }
   return;
  }
  active.forEach(r=>{
@@ -475,11 +427,6 @@ function renderSummary(active,now,hasUpcoming){
   const name=document.createElement("span");name.textContent=r.room.toUpperCase();
   const tm=document.createElement("span");tm.className="sm-time";tm.textContent=`${fmtHM(r._time.start)}〜${fmtHM(r._time.end)}`;
   line.append(name);
-  if(crowdAvail()){
-   const c=SR.crowd(r)||{level:0,at:0},lv=c.level>0&&c.level<4?c.level:0;
-   const dot=document.createElement("span");dot.className="cdot";dot.style.background=CROWD_LV[lv].c;dot.title=CROWD_LV[lv].n;line.append(dot);
-   if(lv&&c.at){const at=document.createElement("span");at.className="sm-at";at.textContent=`${hhmm(c.at)}時点`;line.append(at)}
-  }
   line.append(tm);box.append(line);
   main.append(box);
  });
@@ -511,7 +458,7 @@ function render(){
  const upcoming=todayRooms.filter(r=>r._time.start>now).sort((a,b)=>a._time.start-b._time.start);
  const remainingToday=todayRooms.filter(r=>now<r._time.end);
  $("today-label").textContent="AVAILABLE NOW";
- renderSummary(active,now,upcoming.length>0);
+ renderSummary(active,now,upcoming,todayRooms.length>0);
  const nextPanel=$("next-panel");
  if(upcoming.length){
   nextPanel.style.display="block";
@@ -541,27 +488,6 @@ function render(){
   const right=document.createElement("div");right.className="room-time";
   right.innerHTML=`<div></div>${status}`;
   right.querySelector("div").textContent=r.time;
-  if(isActive&&crowdAvail()){
-   const id=`${r.date}|${r.room}|${r.time}`;
-   const c=SR.crowd(r)||{level:0,at:0},cur=c.level>0&&c.level<4?c.level:0;
-   const pend=typeof SR.crowdPending==="function"?SR.crowdPending(r):null;
-   const dot=document.createElement("span");dot.className="cdot";dot.style.background=CROWD_LV[cur].c;dot.title=CROWD_LV[cur].n;
-   left.querySelector(".room-name").append(dot);
-   el.style.cursor="pointer";el.setAttribute("aria-expanded",String(crowdOpenId===id));
-   el.onclick=()=>{crowdOpenId=crowdOpenId===id?null:id;render()};
-   if(crowdOpenId===id){
-    const cr=document.createElement("div");cr.className="crowd";
-    CROWD_LV.forEach((lv,i)=>{
-     const b=document.createElement("button");b.type="button";
-     b.className="cbtn"+(pend!==null?(pend===i?" pd":""):(cur===i?" on":""));
-     b.style.setProperty("--c",lv.c);b.setAttribute("aria-label",lv.n);b.title=lv.n;
-     b.onclick=ev=>{ev.stopPropagation();if(pend===null)SR.setCrowd(r,i)};
-     cr.append(b);
-    });
-    if(pend===null&&cur){const cap=document.createElement("span");cap.className="ccap";cap.textContent=CROWD_LV[cur].n;cr.append(cap)}
-    left.append(cr);
-   }
-  }
   el.append(left,right);list.append(el);
  });
  $("updated").textContent=dataset.updatedAt?`最終取得：${new Date(dataset.updatedAt).toLocaleString("ja-JP")}`:"最終取得：不明";
@@ -569,12 +495,12 @@ function render(){
 function loadData(obj){
  if(!obj||!Array.isArray(obj.rooms))throw new Error("rooms配列が見つかりません");
  dataset=obj;
- try{localStorage.setItem("studyRoomsData",JSON.stringify(obj))}catch(e){}
+ try{localStorage.setItem("srLiteManual",JSON.stringify(obj))}catch(e){}
  render();
 }
 function fromHash(){
  const hash=location.hash;
- if(!hash.startsWith("#data="))return false;
+ if(!SR.canImport||!hash.startsWith("#data="))return false;
  try{
   const raw=decodeURIComponent(hash.slice(6));
   loadData(JSON.parse(raw));
@@ -583,156 +509,30 @@ function fromHash(){
  }catch(e){console.error(e);return false}
 }
 $("date-select").addEventListener("change",render);
-$("toggle-import").addEventListener("click",()=>{$("import").style.display=$("import").style.display==="block"?"none":"block"});
+$("toggle-import").addEventListener("click",()=>{if(!SR.canImport)return;$("import").style.display=$("import").style.display==="block"?"none":"block"});
 $("load-json").addEventListener("click",()=>{
+ if(!SR.canImport)return;
  try{loadData(JSON.parse($("json-input").value));$("import").style.display="none";$("json-input").value=""}
  catch(e){alert("JSONを読み込めませんでした。内容を確認してください。")}
 });
-if(!fromHash()){
- try{const saved=localStorage.getItem("studyRoomsData");if(saved)loadData(JSON.parse(saved))}catch(e){}
-}
-setInterval(render,30000);
-let lastMin=-1;
+let lastMin="";
 function tick(){
  const d=new Date();
  $("clock").textContent=`${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
- const m=d.getHours()*60+d.getMinutes();
- if(lastMin!==-1&&m!==lastMin)render();
+ const m=todayKey()+"|"+d.getHours()+":"+d.getMinutes();
+ if(lastMin&&m!==lastMin)render();
  lastMin=m;
 }
-tick();setInterval(tick,1000);
-/* アップデートログ（新しいものを上に追加していく） */
-const UPDATES=[
- {d:"2026-11-29",t:"導入",x:"受講証の登録時に、画像の位置をスワイプ・ピンチで調整できるようにしました"},
- {d:"2026-11-29",t:"導入",x:"受講証のスクショを、5回タップで差し替え・削除できるようにしました"},
- {d:"2026-11-29",t:"導入",x:"「受講証」ボタンを追加しました（スクショを1枚登録すると、次からボタンで全画面表示。1秒長押しで閉じます）"},
- {d:"2026-11-28",t:"導入",x:"通知機能を追加しました（右上のボタンでオン／オフ。最後の自習室が終わる3分前にお知らせ）"},
- {d:"2026-11-24",t:"導入",x:"情報が更新されていないときの案内メッセージを追加しました"},
- {d:"2026-11-24",t:"導入",x:"管理者メニュー（右上の≡）と、仮JSONの試し表示（自分の画面だけ）を追加しました"},
- {d:"2026-11-24",t:"修正",x:"使い方の「ホーム画面に追加」の図を、最新のSafariの画面に合わせて作り直しました"},
- {d:"2026-11-24",t:"修正",x:"評価ボタンは、教室一覧のクラスをタップしたときだけ表示するようにしました"},
- {d:"2026-11-24",t:"修正",x:"画面を押しても文字が選択されないようにしました"},
- {d:"2026-11-24",t:"導入",x:"過ぎた日の混雑評価を自動で整理するようにしました"},
- {d:"2026-11-24",t:"導入",x:"混雑状況の共有評価（緑・オレンジ・赤／匿名／リアルタイム）を追加しました"},
- {d:"2026-11-24",t:"導入",x:"アプリアイコンを設定しました"},
- {d:"2026-11-24",t:"導入",x:"アップデートログ（この画面）を追加しました"},
- {d:"2026-11-24",t:"導入",x:"「開発者に感謝」ボタンを1日1回までにしました（翌日にまた押せます）"},
- {d:"2026-11-24",t:"修正",x:"過ぎた日付を日付選択に表示しないようにしました"},
- {d:"2026-11-24",t:"修正",x:"ページを更新しなくても最新の状態に自動で切り替わるようにしました"},
- {d:"2026-11-24",t:"修正",x:"感謝ボタンの位置を黒いフォームの真上に移しました"}
-];
-(function(){
- const pop=$("upd-pop"),btn=$("upd-btn");let last="";
- UPDATES.forEach(u=>{
-  if(u.d!==last){last=u.d;const [y,m,d]=u.d.split("-");const h=document.createElement("div");h.className="ud";h.textContent=`${y}年${+m}月${+d}日`;pop.append(h)}
-  const r=document.createElement("div");r.className="ui";
-  const t=document.createElement("span");t.className="ut"+(u.t==="修正"?" fix":"");t.textContent=u.t;
-  const x=document.createElement("span");x.textContent=u.x;
-  r.append(t,x);pop.append(r);
- });
- btn.addEventListener("click",e=>{e.stopPropagation();pop.hidden=!pop.hidden;btn.setAttribute("aria-expanded",String(!pop.hidden))});
- document.addEventListener("click",e=>{if(!pop.hidden&&!pop.contains(e.target)){pop.hidden=true;btn.setAttribute("aria-expanded","false")}});
-})();
-/* 自動更新：ショートカットからの取り込み・復帰時・新バージョン公開時にリロード不要にする */
+tick();setInterval(()=>{if(!document.hidden)tick()},1000);
+/* ショートカット取り込み・画面復帰時の更新 */
 window.addEventListener("hashchange",fromHash);
-function wake(){tick();fromHash();render();checkVersion()}
+let lastWake=0;
+function wake(){if(Date.now()-lastWake<500)return;lastWake=Date.now();tick();if(SR.canImport)fromHash();render();}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)wake()});
 window.addEventListener("pageshow",wake);
 window.addEventListener("focus",wake);
-window.addEventListener("storage",e=>{if(e.key==="studyRoomsData"&&e.newValue){try{dataset=JSON.parse(e.newValue);render()}catch(_){}}});
-let verBase=null,lastVer=0;
-async function verTag(){
- const r=await fetch(location.pathname+location.search,{method:"HEAD",cache:"no-store"});
- return r.headers.get("etag")||r.headers.get("last-modified")||null;
-}
-async function checkVersion(){
- if(Date.now()-lastVer<60000)return;lastVer=Date.now();
- try{
-  const t=await verTag();if(!t)return;
-  if(verBase===null){verBase=t;return}
-  if(t===verBase)return;
-  const a=document.activeElement;
-  if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;
-  const ed=document.getElementById("ad-editor");if(ed&&!ed.hidden)return;
-  if(SR.test)return;
-  if(Date.now()-(+sessionStorage.getItem("srReload")||0)<60000)return;
-  sessionStorage.setItem("srReload",Date.now());
-  location.reload();
- }catch(e){}
-}
-checkVersion();setInterval(checkVersion,300000);
+
 setTimeout(()=>{if(document.body.classList.contains("locked")&&$("login").hidden){$("login").hidden=false;$("login-msg").textContent="サーバーに接続できません。通信状況を確認してください。"}},8000);
-</script>
-<script>
-/* ---- 終了3分前の通知（任意・ボタンでオン／オフ）---- */
-(function setupNotify(){
- const btn=$("notif-btn"),modal=$("nf-modal"),LS="sr_notif",DONE="sr_notif_done";
- const supported=()=>typeof Notification!=="undefined";
- const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
- const lsSet=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
- let on=false,askMode="on",toastT=0;
- function toast(t,ms){const e=$("nf-toast");e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{e.hidden=true},ms||4500)}
- function registerSW(){if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{})}
- function sync(){
-  on=lsGet(LS)==="1"&&supported()&&Notification.permission==="granted";
-  if(lsGet(LS)==="1"&&!on&&supported()&&Notification.permission==="denied")lsSet(LS,null);
-  btn.classList.toggle("on",on);btn.setAttribute("aria-pressed",String(on));
-  $("nf-label").textContent=on?"通知オン中":"通知をオン";
- }
- function lastEndToday(){
-  const d=activeData();if(!d||!Array.isArray(d.rooms))return null;
-  const rs=d.rooms.filter(r=>parseDate(r.date)===todayKey()).map(r=>({room:r.room,t:hm(r.time)})).filter(r=>r.t);
-  if(!rs.length)return null;
-  const end=Math.max(...rs.map(r=>r.t.end));
-  return{end,names:rs.filter(r=>r.t.end===end).map(r=>r.room)};
- }
- async function notify(L){
-  const title="あと3分で自習室が終わります";
-  const body=`${L.names.join("・")} が ${fmtHM(L.end)} に終了します`;
-  let shown=false;
-  try{
-   const reg=("serviceWorker" in navigator)?await navigator.serviceWorker.getRegistration():null;
-   if(reg&&reg.showNotification){await reg.showNotification(title,{body,icon:"./IMG_4943.jpeg",tag:"sr-last-room"});shown=true}
-  }catch(e){}
-  if(!shown){try{new Notification(title,{body,icon:"./IMG_4943.jpeg",tag:"sr-last-room"});shown=true}catch(e){}}
-  if(!document.hidden)toast(title+"\n"+body,8000);
- }
- function check(){
-  if(!on||SR.test||document.body.classList.contains("locked"))return;
-  const L=lastEndToday();if(!L)return;
-  const d=new Date(),s=d.getHours()*3600+d.getMinutes()*60+d.getSeconds();
-  if(s<L.end*60-180||s>=L.end*60)return;
-  const mark=todayKey()+"|"+L.end;
-  if(lsGet(DONE)===mark)return;
-  lsSet(DONE,mark);notify(L);
- }
- function openAsk(mode){
-  askMode=mode;
-  $("nf-title").textContent=mode==="on"?"通知をオンにしますか？":"通知をオフにしますか？";
-  $("nf-text").textContent=mode==="on"?"3分前に知らせるのでそれまでは慌てずに安心して勉強できます。":"最後の自習室が終わる前のお知らせが届かなくなります。";
-  modal.hidden=false;
- }
- const closeAsk=()=>{modal.hidden=true};
- btn.addEventListener("click",()=>openAsk(on?"off":"on"));
- $("nf-no").addEventListener("click",closeAsk);
- modal.addEventListener("click",e=>{if(e.target===modal)closeAsk()});
- document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!modal.hidden)closeAsk()});
- $("nf-yes").addEventListener("click",async()=>{
-  closeAsk();
-  if(askMode==="off"){lsSet(LS,null);sync();toast("通知をオフにしました");return}
-  if(!supported()){toast("この環境では通知を使えません。\niPhoneはホーム画面に追加したアプリから開いてください。",7000);return}
-  let p=Notification.permission;
-  if(p==="default"){try{p=await Notification.requestPermission()}catch(e){p="denied"}}
-  if(p!=="granted"){sync();toast("通知が許可されていません。\n端末の設定で通知を許可してください。",7000);return}
-  lsSet(LS,"1");registerSW();sync();
-  const L=lastEndToday(),n=new Date(),nowM=n.getHours()*60+n.getMinutes();
-  toast(L&&L.end-3>nowM?`通知をオンにしました。\n本日は ${fmtHM(L.end-3)} にお知らせします。`:"通知をオンにしました。\n次の自習室の日にお知らせします。");
-  check();
- });
- sync();if(on)registerSW();
- setInterval(()=>{sync();check()},2000);
- ["visibilitychange","pageshow","focus"].forEach(ev=>window.addEventListener(ev,()=>{if(ev!=="visibilitychange"||!document.hidden){sync();check()}}));
-})();
 </script>
 <script type="module">
 /* ====== 設定（SETUP.md参照）====== */
@@ -745,6 +545,7 @@ const FIREBASE_CONFIG={
 const ADMIN_UID="Lp5Fz0uB7mRGOBPKAo8xoiNrvIH3"; // 学籍番号347192で最初に登録したアカウントのUID
 const FB="https://www.gstatic.com/firebasejs/10.14.1/";
 const MAX_JSON=300000;
+
 
 async function main(){
  const loginEl=$("login"),msgEl=$("login-msg");
@@ -775,7 +576,7 @@ async function main(){
  }
  const app=m.initializeApp(FIREBASE_CONFIG),auth=m.getAuth(app),db=m.getFirestore(app);
  const {doc,collection,getDoc,getDocs,onSnapshot,writeBatch,serverTimestamp,query,orderBy,limit,addDoc,setDoc,where}=m;
- let isAdmin=false,testerOK=false,unsub=null,rendered=false;
+ let isAdmin=false,testerOK=false,unsub=null;
 
  /* ---- 学籍番号 → 擬似メール（学籍番号そのものは保存しない）---- */
  async function idToEmail(id){
@@ -812,10 +613,7 @@ async function main(){
  $("logout").addEventListener("click",()=>m.signOut(auth));
 
  /* ---- 表示切替 ---- */
- function refresh(){
-  if(!activeData()){if(rendered)location.reload();else render();return}
-  rendered=true;render();
- }
+ function refresh(){render();}
  function parseShared(snap){
   if(!snap.exists())return null;
   try{const o=JSON.parse(snap.data().json);return o&&Array.isArray(o.rooms)?o:null}catch(e){return null}
@@ -915,7 +713,7 @@ async function main(){
   $("ad-check").onclick=()=>{const r=validate($("ad-json").value);msg(r.err?"エラー:\n"+r.err.join("\n"):"検証OK（rooms "+r.ok.rooms.length+"件）")};
   async function loadBackups(){
    try{
-    const s=await getDocs(query(collection(db,"backups"),orderBy("savedAt","desc"),limit(15)));
+    const s=await getDocs(query(collection(db,"backups"),orderBy("savedAt","desc"),limit(1)));
     const sel=$("ad-bk");sel.innerHTML='<option value="">バックアップを選択</option>';bk.clear();
     s.forEach(d=>{
      const x=d.data();bk.set(d.id,x.json);let n="?";try{n=JSON.parse(x.json).rooms.length}catch(e){}
@@ -930,6 +728,7 @@ async function main(){
    try{$("ad-json").value=JSON.stringify(JSON.parse(j),null,2);msg("読み込みました。内容を確認して「検証して保存」で復元します。")}catch(e){msg("このバックアップは読み込めません")}
   };
   $("ad-save").onclick=async()=>{
+   if(!navigator.onLine||!SR.serverReady)return msg("オフラインまたは未同期のため共有保存はできません");
    const r=validate($("ad-json").value);
    if(r.err)return msg("保存できません:\n"+r.err.join("\n"));
    const prev=real(),next=r.ok,a=new Set((prev&&prev.rooms||[]).map(key));
@@ -945,13 +744,14 @@ async function main(){
    }catch(e){msg("保存に失敗しました。既存データは変更されていません。\n"+fsErr(e))}
   };
   $("ad-unshare").onclick=async()=>{
+   if(!navigator.onLine||!SR.serverReady)return msg("オフラインまたは未同期のため共有解除はできません");
    if(!SR.shared)return msg("現在、共有中のデータはありません");
    if(!confirm("共有を解除し、従来の表示（ショートカット取得データ）に戻します。現在の共有データはバックアップされます。"))return;
    try{
     const w=writeBatch(db);
     w.set(doc(collection(db,"backups")),{json:JSON.stringify(SR.shared),savedAt:serverTimestamp(),by:auth.currentUser.uid});
     w.delete(doc(db,"studyRooms","current"));
-    await w.commit();msg("共有を解除しました");loadBackups();
+    await w.commit();msg("共有を解除しました");await purgeBackups();loadBackups();
    }catch(e){msg("失敗しました。既存データは変更されていません。\n"+fsErr(e))}
   };
   $("ad-test").onclick=async()=>{
@@ -1163,69 +963,12 @@ async function main(){
  });
  function stopAll(){
   if(unsub){unsub();unsub=null}
-  disableCrowd();closeTicket();
+  closeTicket();
   topBtn.hidden=true;menuBtn.hidden=true;
  }
 
- /* ---- 混雑状況（匿名・全ユーザー共有）：UID等は保存しない ---- */
- let unsubCrowd=null,crowdDay="";const crowdMap=new Map(),crowdPending=new Map();
- const slotOf=r=>`${fmtHM(r._time.start)}-${fmtHM(r._time.end)}`;
- const crowdId=(day,room,slot)=>`${day}~${encodeURIComponent(room.trim())}~${slot}`;
- function startCrowd(){
-  if(unsubCrowd)unsubCrowd();
-  crowdMap.clear();crowdDay=todayKey();
-  // 送信中（未確定）の書き込みは画面に反映しない＝サーバーに保存されたものだけを表示
-  unsubCrowd=onSnapshot(query(collection(db,"crowd"),where("day","==",crowdDay)),{includeMetadataChanges:true},
-   snap=>{
-    snap.docs.forEach(d=>{
-     if(d.metadata.hasPendingWrites)return;
-     crowdMap.set(d.id,d.data());
-     if(crowdPending.get(d.id)===d.data().level){crowdPending.delete(d.id);SR.closeCrowd()}
-    });
-    refresh();
-   },()=>{});
- }
- function enableCrowd(){
-  startCrowd();
-  SR.crowd=r=>{
-   const x=crowdMap.get(crowdId(parseDate(r.date)||"",r.room,slotOf(r)));
-   return x?{level:x.level,at:x.at&&x.at.toMillis?x.at.toMillis():0}:null;
-  };
-  SR.crowdPending=r=>{const v=crowdPending.get(crowdId(parseDate(r.date)||"",r.room,slotOf(r)));return v===undefined?null:v};
-  SR.setCrowd=async(r,level)=>{
-   if(SR.test)return;
-   const day=todayKey(),now=nowMinutes();
-   if(parseDate(r.date)!==day||!(now>=r._time.start&&now<r._time.end)){alert("利用時間外のため評価できません");refresh();return}
-   const id=crowdId(day,r.room,slotOf(r));
-   if(crowdPending.has(id))return;
-   crowdPending.set(id,level);refresh();   // 保存が確認できるまで「送信中」表示
-   try{
-    await Promise.race([
-     setDoc(doc(db,"crowd",id),{day,roomKey:encodeURIComponent(r.room.trim()),slot:slotOf(r),level,at:serverTimestamp()}),
-     new Promise((_,rej)=>setTimeout(()=>rej({code:"timeout"}),10000))
-    ]);
-    setTimeout(()=>{if(crowdPending.delete(id)){SR.closeCrowd();refresh()}},2500);
-   }catch(e){
-    crowdPending.delete(id);refresh();
-    alert("評価を保存できませんでした（"+(e&&e.code||"error")+"）\n通信を確認してください。");
-   }
-  };
- }
- function disableCrowd(){
-  if(unsubCrowd){unsubCrowd();unsubCrowd=null}
-  crowdMap.clear();crowdPending.clear();SR.crowd=null;SR.setCrowd=null;SR.crowdPending=null;
- }
- setInterval(()=>{if(unsubCrowd&&crowdDay!==todayKey())startCrowd()},60000);
- // 管理者がログインしたとき、過ぎた日の評価データを削除して整理する
- async function purgeCrowd(){
-  try{
-   const q=await getDocs(query(collection(db,"crowd"),where("day","<",todayKey())));
-   if(q.empty)return;
-   const w=writeBatch(db);q.docs.slice(0,400).forEach(d=>w.delete(d.ref));await w.commit();
-  }catch(e){}
- }
- // 管理者がログインしたとき、古いバックアップを自動整理（直近KEEP件だけ残す）
- const BACKUP_KEEP=3;
+ // 更新・共有解除時のみ、直前のバックアップ1件を残す
+ const BACKUP_KEEP=1;
  async function purgeBackups(){
   try{
    const s=await getDocs(query(collection(db,"backups"),orderBy("savedAt","desc")));
@@ -1239,24 +982,40 @@ async function main(){
  m.onAuthStateChanged(auth,user=>{
   stopAll();
   teardownAdmin();
-  if(!user){isAdmin=false;SR.shared=null;showLogin();setMode("login");return}
-  isAdmin=!!ADMIN_UID&&user.uid===ADMIN_UID;
+  SR.shared=null;dataset=null;SR.canImport=false;SR.serverReady=false;SR.ready=false;
+  $("toggle-import").hidden=true;$("import").style.display="none";
+  SR.status=null;
+  if(!user){isAdmin=false;$("offline-note").hidden=true;showLogin();setMode("login");return}
+  isAdmin=!!ADMIN_UID&&user.uid===ADMIN_UID;SR.canImport=isAdmin;
+  const cacheKey="srLiteShared:"+user.uid;
+  try{const v=localStorage.getItem(cacheKey);if(v)SR.shared=JSON.parse(v)}catch(e){}
+  if(isAdmin){try{const v=localStorage.getItem("srLiteManual")||localStorage.getItem("studyRoomsData");if(v)dataset=JSON.parse(v)}catch(e){};fromHash()}
+  else if(location.hash.startsWith("#data="))history.replaceState(null,"",location.pathname+location.search);
   loginEl.hidden=true;document.body.classList.remove("locked");
   if(isAdmin)buildAdmin();
-  enableCrowd();
-  if(isAdmin){purgeCrowd();purgeBackups()}
-  menuBtn.hidden=!isAdmin;
-  topBtn.disabled=false;
-  topBtn.hidden=false;
-  SR.ready=false;   // 最初の共有データが届くまでは「未更新」メッセージを出さない
-  setTimeout(()=>{if(SR.ready===false){SR.ready=true;refresh()}},5000);
-  unsub=onSnapshot(doc(db,"studyRooms","current"),
-   snap=>{SR.shared=parseShared(snap);SR.ready=true;refresh()},
-   ()=>{SR.shared=null;SR.ready=true;refresh()});
+  $("toggle-import").hidden=!isAdmin;
+  menuBtn.hidden=!isAdmin;topBtn.disabled=false;topBtn.hidden=false;
+  const status=()=>{const e=$("offline-note");e.hidden=!!(navigator.onLine&&SR.serverReady)||!SR.shared;e.textContent=navigator.onLine?"同期前・前回取得した情報を表示しています":"オフライン・前回取得した情報を表示しています"};
+  SR.status=status;status();
+  SR.ready=!!SR.shared||!navigator.onLine;
+  setTimeout(()=>{if(auth.currentUser===user&&SR.ready===false){SR.ready=true;refresh()}},5000);
+  unsub=onSnapshot(doc(db,"studyRooms","current"),{includeMetadataChanges:true},snap=>{
+   if(auth.currentUser!==user)return;
+   if(snap.metadata.fromCache){SR.serverReady=false;status();return}
+   const next=parseShared(snap),changed=JSON.stringify(next)!==JSON.stringify(SR.shared),wasReady=SR.ready;
+   SR.shared=next;SR.serverReady=true;SR.ready=true;
+   try{if(next)localStorage.setItem(cacheKey,JSON.stringify(next));else localStorage.removeItem(cacheKey)}catch(e){}
+   status();if(changed||!next||!wasReady)refresh();
+  },()=>{SR.serverReady=false;SR.ready=true;status();refresh()});
   refresh();
  });
 }
+window.addEventListener("offline",()=>{SR.serverReady=false;SR.status?.()});
+window.addEventListener("online",()=>SR.status?.());
 main();
+</script>
+<script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).catch(console.warn);
 </script>
 </body>
 </html>
