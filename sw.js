@@ -1,5 +1,5 @@
 /* Study R00ms — local-only offline shell. */
-const CACHE='study-r00ms-production-v2-local';
+const CACHE='study-r00ms-production-v3-local';
 const HOME=new URL('index.html',self.registration.scope).href;
 const ICON=new URL('IMG_4943.jpeg',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.add(new Request(HOME,{cache:'reload'}));try{await c.add(ICON)}catch(e){}await self.skipWaiting()})()));
